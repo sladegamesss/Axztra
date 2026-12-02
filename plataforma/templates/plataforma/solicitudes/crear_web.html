@@ -111,7 +111,7 @@
                 </div>
             </section>
 
-            {# Paso 4: diseño y detalles (estilo, contenido, presupuesto y contacto). #}
+            {# Paso 4: diseño y detalles. #}
             <section class="paso-formulario" data-paso="4">
                 <h2>Diseño y detalles</h2>
                 <p class="indicador">Paso 4 de 4</p>
@@ -122,10 +122,6 @@
                     {% include "plataforma/includes/opciones.html" with campo=form.estilo_visual catalogo=info_estilos %}
                 </div>
                 {% include "plataforma/includes/campo.html" with campo=form.colores %}
-                <div class="grupo">
-                    <div class="grupo-titulo">{{ form.secciones.label }}</div>
-                    {% include "plataforma/includes/opciones.html" with campo=form.secciones icono="fa-regular fa-square-check" %}
-                </div>
                 {% include "plataforma/includes/campo.html" with campo=form.sitios_referencia %}
 
                 <h3 class="subtitulo-paso">Contenido</h3>
@@ -136,19 +132,14 @@
                 {% include "plataforma/includes/campo.html" with campo=form.tiene_contenido %}
                 <p class="pequeno texto-2">Podrás adjuntar tu logo, fotos o textos desde la solicitud una vez enviada.</p>
 
-                <h3 class="subtitulo-paso">Plazos y contacto</h3>
-                <div class="grilla grilla-2">
-                    {% include "plataforma/includes/campo.html" with campo=form.dominio %}
-                    {% include "plataforma/includes/campo.html" with campo=form.presupuesto %}
-                </div>
+                <h3 class="subtitulo-paso">Contacto</h3>
                 
-                <!-- NUEVO MENSAJE DE REVISIÓN (reemplaza a fecha_deseada) -->
+                <!-- MENSAJE DE REVISIÓN (reemplaza a fecha_deseada) -->
                 <div style="text-align: center; margin-bottom: 20px; padding: 15px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05); color: #e0e0e0; font-size: 0.95rem;">
                     <i class="fa-regular fa-clock" style="margin-right: 8px; color: #ff8c42;"></i>
-                    Tu solicitud entrará en revisión en 24 horas hábiles una vez finalices la cotizacion</strong>.
+                    Tu solicitud entrará en revisión en 24 horas hábiles una vez finalices la cotización.
                 </div>
                 
-                <div class="grupo">
                 <div class="grupo">
                     <div class="grupo-titulo">{{ form.medio_contacto.label }}</div>
                     {% include "plataforma/includes/opciones.html" with campo=form.medio_contacto icono="fa-regular fa-comment-dots" %}
